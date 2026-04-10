@@ -18,7 +18,7 @@ This is a simple SpringBoot application that integrates with the Genderize API t
 
 ## Endpoints
 
- 1. `api/classify`
+- `GET api/classify`
 
 Example
 
@@ -32,7 +32,7 @@ Example
 {
   "status": "success",
   "data": {
-    "name": "Blaise",
+    "name": "Alex",
     "gender": "male",
     "probability": 0.96,
     "sample_size": 8880,
