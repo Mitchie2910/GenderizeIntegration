@@ -55,7 +55,7 @@ public class GenderizeService {
                     .gender(gender)
                     .probability(probability)
                     .sampleSize(sampleSize)
-                    .isConfident(isConfident)
+                    .confident(isConfident)
                     .processedAt(Instant.now().toString())
                     .build();
 

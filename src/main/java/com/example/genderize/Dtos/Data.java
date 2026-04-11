@@ -10,6 +10,7 @@ import lombok.Builder;
 
 import java.time.Instant;
 @Builder
+@lombok.Data
 @JsonPropertyOrder({"name", "gender", "probability", "sample_size", "is_confident", "processed_at"})
 public class Data {
     @JsonProperty("name")
@@ -25,7 +26,7 @@ public class Data {
     private final long sampleSize;
 
     @JsonProperty("is_confident")
-    private final boolean isConfident;
+    private final boolean confident;
 
     @JsonProperty("processed_at")
     private final String processedAt;
@@ -41,7 +42,7 @@ public class Data {
         this.gender = gender;
         this.probability = probability;
         this.sampleSize = sampleSize;
-        this.isConfident = isConfident;
+        this.confident = isConfident;
         this.processedAt = processedAt;
     }
 }
