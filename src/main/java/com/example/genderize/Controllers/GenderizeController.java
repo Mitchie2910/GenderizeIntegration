@@ -17,6 +17,7 @@ import java.util.concurrent.CompletableFuture;
 @Validated
 @RestController
 @RequestMapping("/api")
+@CrossOrigin(origins = "*")
 public class GenderizeController {
     private final GenderizeService genderizeService;
 
