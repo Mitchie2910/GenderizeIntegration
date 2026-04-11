@@ -18,5 +18,5 @@ public class GenderizeResponse {
     private final String countryId;
 
     @JsonProperty("probability")
-    private final float probability;
+    private final double probability;
 }

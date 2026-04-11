@@ -34,9 +34,11 @@ public class GenderizeService {
             // Obtain response object from Genderize API and extract fields for processing
             GenderizeResponse response = genderizeClient.genderizeRequest(name);
             LOGGER.info("REST CLIENT SUCCESS");
-            float probability = response.getProbability();
+            double probability = response.getProbability();
             long sampleSize = response.getCount();
             String gender = response.getGender();
+
+
 
 
             // Edge case check
@@ -45,7 +47,7 @@ public class GenderizeService {
             }
 
             // Confidence check
-            boolean isConfident = probability >= 0.7 && sampleSize >= 100;
+            boolean isConfident = Double.compare(probability, 0.7) >= 0 && sampleSize >=100;
 
             // Build data DTO
             Data data = Data.builder()
